@@ -104,7 +104,7 @@ def train_model(model_class, name, epochs=15):
             best_val_loss = val_loss
             best_epoch = epoch + 1
 
-            torch.save(model.state_dict(), f"{name}_best.pth")
+            torch.save(model.state_dict(), f"checkpoints/{name}_best.pth")
 
         print(f"{name} - Epoch {epoch + 1}/{epochs}")
         print(f"Training loss: {train_loss:.4f}")
@@ -116,7 +116,7 @@ def train_model(model_class, name, epochs=15):
     print("Najlepšia epocha:", best_epoch)
     print("Najnižšia validačná chyba:", best_val_loss)
 
-    with open(f"{name}_history.csv", "w", newline="") as file:
+    with open(f"results/metrics/{name}_history.csv", "w", newline="") as file:
         writer = csv.writer(file)
 
         writer.writerow([
@@ -162,7 +162,7 @@ def plot_results(name, epochs, train_losses, val_losses,
 
     plt.tight_layout()
 
-    fig.savefig(f"{name}_learning_curves.png", dpi=300)
+    fig.savefig(f"results/plots/{name}_learning_curves.png", dpi=300)
 
     plt.close(fig)
 
