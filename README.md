@@ -23,7 +23,7 @@ Dáta sa sťahujú automaticky pri prvom spustení do priečinka `data/` prostre
 ├── results/
 │   ├── metrics/            # História trénovania (*_history.csv) a finálne výsledky (test_results.csv)
 │   └── plots/              # Krivky učenia, matice zámen a ukážky chýb (*.png)
-├── paper.docx              # Záverečná správa k projektu
+├── praca.pdf               # Záverečná správa k projektu
 └── README.md
 ```
 
