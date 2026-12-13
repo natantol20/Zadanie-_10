@@ -15,15 +15,15 @@ Dáta sa sťahujú automaticky pri prvom spustení do priečinka `data/` prostre
 ```text
 .
 ├── src/
-│   ├── dataset.py          # Načítanie Fashion-MNIST, rozdelenie 50k/10k/10k, DataLoadery
-│   ├── models.py           # Definície modelov MLP, CNN a CNN_Dropout (nn.Module)
-│   ├── train.py            # Trénovacia a validačná slučka, ukladanie najlepších váh a kriviek
-│   └── evaluate.py         # Vyhodnotenie na testovacej množine, matice zámen a analýza chýb
-├── checkpoints/            # Uložené najlepšie váhy modelov (*_best.pth)
+│   ├── dataset.py          # nacitanie Fashion-MNIST, rozdelenie 50k/10k/10k, DataLoadery
+│   ├── models.py           # definicie modelov MLP, CNN a CNN_Dropout (nn.Module)
+│   ├── train.py            # trenovacia a validacna slucka, ukladanie najlepsich vah a kriviek
+│   └── evaluate.py         # vyhodnotenie na testovacej mnozine, matice zamen a analyza chyb
+├── checkpoints/            # ulozene najlepsie vahy modelov (*_best.pth)
 ├── results/
-│   ├── metrics/            # História trénovania (*_history.csv) a finálne výsledky (test_results.csv)
-│   └── plots/              # Krivky učenia, matice zámen a ukážky chýb (*.png)
-├── praca.pdf               # Záverečná správa k projektu
+│   ├── metrics/            # historia trenovania (*_history.csv) a finalne vysledky (test_results.csv)
+│   └── plots/              # krivky ucenia, matice zamen a ukazky chyb (*.png)
+├── praca.pdf               # zaverecna sprava k projektu
 └── README.md
 ```
 
@@ -53,8 +53,8 @@ Všetky príkazy spúšťajte z **koreňového priečinka repozitára**:
 
 3. **Voliteľná kontrola dát a architektúr:**
    ```bash
-   python src/dataset.py   # Vypíše štatistiky datasetu a zobrazí ukážku každej triedy
-   python src/models.py    # Vypíše výstupné rozmery a počty parametrov modelov
+   python src/dataset.py   # vypise statistiky datasetu a zobrazi ukazku kazdej triedy
+   python src/models.py    # vypise vystupne rozmery a pocty parametrov modelov
    ```
 
 ## Výsledky na testovacej množine
