@@ -67,5 +67,5 @@ Všetky príkazy spúšťajte z **koreňového priečinka repozitára**:
 
 ## Reprodukovateľnosť
 
-- Rozdelenie trénovacej množiny (50 000 trénovacích / 10 000 validačných obrázkov), inicializácia váh modelov aj miešanie trénovacích dávok používajú pevné semeno `42`.
+- Rozdelenie trénovacej množiny (50 000 trénovacích / 10 000 validačných obrázkov), inicializácia váh modelov aj miešanie trénovacích dávok používajú pevnú počiatočnú hodnotu `42`.
 - Testovacia množina (10 000 obrázkov) sa nepoužíva počas trénovania ani pri výbere najlepšieho modelu.
