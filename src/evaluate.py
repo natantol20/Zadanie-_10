@@ -59,7 +59,7 @@ def show_errors(name, all_labels, all_predictions):
 
     plt.tight_layout()
 
-    fig.savefig(f"{name}_errors.png", dpi=300)
+    fig.savefig(f"results/plots/{name}_errors.png", dpi=300)
 
     plt.close(fig)
 
@@ -68,7 +68,7 @@ def test_model(model_class, name):
     model = model_class()
 
     model.load_state_dict(
-        torch.load(f"{name}_best.pth", weights_only=True)
+        torch.load(f"checkpoints/{name}_best.pth", weights_only=True)
     )
 
     model.eval()
@@ -113,7 +113,7 @@ def test_model(model_class, name):
 
     plt.tight_layout()
 
-    fig.savefig(f"{name}_confusion_matrix.png", dpi=300)
+    fig.savefig(f"results/plots/{name}_confusion_matrix.png", dpi=300)
 
     plt.close(fig)
 
@@ -146,7 +146,7 @@ def test_model(model_class, name):
                     break
 
         plt.tight_layout()
-        fig.savefig("CNN_Dropout_errors.png")
+        fig.savefig("results/plots/CNN_Dropout_errors.png")
         plt.close(fig)
 
     return [name, parameters, accuracy * 100, macro_f1]
@@ -160,7 +160,7 @@ if __name__ == "__main__":
         test_model(CNN_Dropout, "CNN_Dropout")
     ]
 
-    with open("test_results.csv", "w", newline="") as file:
+    with open("results/metrics/test_results.csv", "w", newline="") as file:
 
         writer = csv.writer(file)
 
